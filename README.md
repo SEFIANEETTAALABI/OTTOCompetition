@@ -4,12 +4,6 @@ Solution au challenge Kaggle [OTTO – Multi-Objective Recommender System](https
 
 L'approche repose sur des **matrices de co-visitation** construites avec [Polars](https://pola.rs/). Elle est simple, sans réseau de neurones, et tient en mémoire sur un notebook Kaggle.
 
-![Graphical Abstract](graphical_abstract-1.png)
-
-> Version vectorielle : [`graphical_abstract.pdf`](graphical_abstract.pdf) · source LaTeX/TikZ : [`graphical_abstract.tex`](graphical_abstract.tex)
-
----
-
 ## Résultats (validation locale)
 
 | Modèle                          | Clicks | Carts  | Orders | **Score pondéré** |
